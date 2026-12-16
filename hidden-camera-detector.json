@@ -1,0 +1,35 @@
+{
+  "ads": {
+    "ads_status": "on",
+    "admob_ads": "on",
+    "adx_ads": "off",
+    "custom_ads": "off",
+    "admob_app_open": "ca-app-pub-4528053654204519/1759383654",
+    "admob_banner": "ca-app-pub-4528053654204519/2142527039",
+    "admob_interstitial": "ca-app-pub-4528053654204519/4577118681",
+    "admob_native": "ca-app-pub-4528053654204519/5920768758",
+    "admob_reward_ad": "ca-app-pub-4528053654204519/9637873677",
+    "adx_app_open": "",
+    "adx_banner": "",
+    "adx_interstitial": "",
+    "adx_native": "",
+    "adx_reward_ad": "",
+    "ads_frequency": 1,
+    "interstitial_ads_flow": [
+      "Admob"
+    ],
+    "native_ads_flow": [
+      "Admob"
+    ],
+    "custom_urls": [
+      ""
+    ]
+  },
+  "app_settings": {
+    "contact_us": "",
+    "privacy_policy": "",
+    "notification_url": "",
+    "inappbanner_click_limit": 5,
+    "inappbanner_url": ""
+  }
+}
